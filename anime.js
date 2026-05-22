@@ -9,6 +9,9 @@
 
 // Defaults
 
+const isMobile = window.innerWidth < 768;
+const translateX = isMobile ? [-300, 0] : [-1000, 0];
+
 var defaultInstanceSettings = {
   update: null,
   begin: null,
